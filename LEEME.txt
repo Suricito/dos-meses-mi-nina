@@ -1,0 +1,14 @@
+PÁGINA ROMÁNTICA — FELICES DOS MESES ❤️
+
+1. Descomprime el ZIP.
+2. Abre la carpeta "dos_meses_romantico" en Visual Studio Code.
+3. Abre index.html con Live Server (o haz doble clic para una vista previa).
+4. La foto está en assets/nuestros-momentos.jpg.
+
+PARA TENER UN CÓDIGO QR QUE FUNCIONE DESDE CUALQUIER CELULAR:
+- Primero publica esta carpeta en un servicio de hosting estático, por ejemplo GitHub Pages o Netlify.
+- Cuando tengas la dirección pública (URL), crea el QR usando esa URL.
+- Un QR definitivo no puede generarse todavía porque la página aún no tiene una dirección pública.
+
+MÚSICA:
+La página está preparada sin música para evitar incluir una canción con derechos de autor. Si quieres, después podemos añadir un archivo de audio que tengas permiso para usar.

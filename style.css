@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root { --cream: #fff4ee; --pink: #f2b7c8; --wine: #6e263f; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; min-height: 100vh; color: var(--cream);
+  background: radial-gradient(ellipse at 50% 0%, #482332 0%, #1b1018 52%, #100b10 100%);
+  font-family: "DM Sans", sans-serif; overflow-x: hidden;
+}
+.ambient { position: fixed; inset: 0; pointer-events: none; opacity: .2;
+  background-image: radial-gradient(#fff 0.6px, transparent 0.6px);
+  background-size: 34px 34px; mask-image: linear-gradient(to bottom, black, transparent 75%); }
+.page { width: min(100% - 30px, 760px); margin: 0 auto; padding: 28px 0 24px; position: relative; }
+.cover { min-height: calc(100svh - 52px); display: flex; flex-direction: column; justify-content: center; }
+.photo-frame { min-height: 690px; height: min(82svh, 850px); position: relative; overflow: hidden; border-radius: 28px; border: 1px solid #ffffff30; box-shadow: 0 25px 90px #0008; background: #24151d; }
+.photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; position: absolute; inset: 0; filter: saturate(.82); }
+.photo-shade { position: absolute; inset: 0; background: linear-gradient(180deg, #160c1430 5%, #160c1400 35%, #160c14e8 100%); }
+.cover-copy { position: absolute; left: clamp(22px, 6vw, 54px); right: clamp(22px, 6vw, 54px); bottom: clamp(34px, 7vh, 68px); text-align: center; }
+.eyebrow, .letter-top, .tiny-note { letter-spacing: .22em; font-size: 10px; font-weight: 600; }
+.eyebrow { color: #f5c9d5; }
+h1 { font: 600 clamp(43px, 9vw, 72px)/1.03 "Playfair Display", serif; margin: 17px 0 14px; text-shadow: 0 3px 24px #0009; }
+h1 em { color: #f3bdcd; font-weight: 500; }
+.cover-copy p { font-size: 15px; line-height: 1.6; color: #fff0f0; max-width: 390px; margin: 0 auto 25px; }
+.main-button { border: 0; border-radius: 99px; background: #f3c2d0; color: #3a1725; padding: 15px 25px; font: 600 14px "DM Sans"; cursor: pointer; box-shadow: 0 8px 30px #0005; transition: transform .2s, background .2s; }
+.main-button:hover { transform: translateY(-3px); background: #ffe0e8; }
+.main-button span { margin-left: 8px; }
+.tiny-note { text-align: center; color: #d9aab9; margin: 17px 0 0; font-size: 9px; }
+.letter { max-width: 680px; margin: 50px auto 30px; padding: clamp(25px, 6vw, 58px); border: 1px solid #f2c7d42c; border-radius: 25px; background: linear-gradient(145deg, #fff8f3 0%, #fce9ed 100%); color: #39232c; box-shadow: 0 25px 80px #0006; animation: appear .8s ease both; }
+.hidden { display: none; }
+.letter-top { color: #a45d76; text-align: center; font-size: 9px; }
+.letter-top span { padding: 0 8px; color: #c17a91; }
+.heart { text-align: center; color: #c65b7b; font-size: 33px; margin: 24px 0 5px; animation: pulse 1.8s infinite; }
+h2 { font: 600 clamp(32px, 7vw, 46px) "Playfair Display", serif; text-align: center; margin: 5px 0 28px; color: #6d3048; }
+article p { font-size: 15px; line-height: 1.9; margin: 0 0 19px; color: #49343c; }
+.closing { text-align: center; font: 600 clamp(19px, 4vw, 25px) "Playfair Display", serif; line-height: 1.5; color: #843d59; margin: 30px 0 25px; }
+.closing span { white-space: nowrap; }
+.text-button { display: block; margin: 0 auto; border: 0; background: transparent; color: #96566e; text-decoration: underline; cursor: pointer; font: 500 13px "DM Sans"; padding: 10px; }
+footer { text-align: center; color: #c995a7; font-size: 9px; letter-spacing: .2em; padding: 12px 0 0; }
+footer span { color: #e5a6b9; padding-left: 5px; }
+.floating-hearts { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 5; }
+.float-heart { position: absolute; bottom: -30px; color: #f3b8ca; opacity: 0; animation: rise 5.5s linear forwards; text-shadow: 0 0 15px #f5b8ca88; }
+@keyframes rise { 0% { transform: translateY(0) rotate(0); opacity: 0; } 12% { opacity: .75; } 100% { transform: translateY(-110vh) rotate(35deg); opacity: 0; } }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.13); } }
+@keyframes appear { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 520px) {
+  .page { width: min(100% - 18px, 760px); padding-top: 9px; }
+  .photo-frame { height: 82svh; min-height: 570px; border-radius: 21px; }
+  .cover-copy p { font-size: 14px; }
+  .letter { margin-top: 28px; padding: 27px 22px; border-radius: 20px; }
+  article p { font-size: 14px; line-height: 1.85; }
+}
